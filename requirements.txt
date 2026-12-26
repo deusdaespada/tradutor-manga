@@ -1,0 +1,6 @@
+flask>=3.0
+opencv-python-headless>=4.9
+numpy>=1.26
+Pillow>=10.1
+pytesseract>=0.3.10
+# opcional (tradução sem Ollama): argostranslate
